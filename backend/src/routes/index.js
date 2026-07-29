@@ -1,7 +1,6 @@
 const express = require('express');
 const router = express.Router();
 
-// Health check route — useful to quickly verify the API is alive
 router.get('/health', (req, res) => {
     res.status(200).json({
         success: true,
@@ -10,8 +9,9 @@ router.get('/health', (req, res) => {
     });
 });
 
-// Module routes will be mounted here as we build them:
-// router.use('/auth', require('./auth.routes'));
+router.use('/auth', require('./auth.routes'));
+
+// Future modules will mount here:
 // router.use('/profile', require('./profile.routes'));
 // router.use('/projects', require('./project.routes'));
 // router.use('/applications', require('./application.routes'));
