@@ -10,9 +10,8 @@ router.get('/health', (req, res) => {
 });
 
 router.use('/auth', require('./auth.routes'));
+router.use('/profile', require('./profile.routes'));
 
-// Future modules will mount here:
-// router.use('/profile', require('./profile.routes'));
 // router.use('/projects', require('./project.routes'));
 // router.use('/applications', require('./application.routes'));
 // router.use('/invitations', require('./invitation.routes'));
