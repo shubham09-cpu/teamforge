@@ -11,10 +11,10 @@ const statusColors = {
 
 const ProjectCard = ({ project }) => {
   return (
+    
     <Link
       to={`/projects/${project.project_id}`}
-      className="block bg-white p-5 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition"
-    >
+      className="block bg-white p-5 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition">
       <div className="flex justify-between items-start mb-2">
         <h3 className="font-semibold text-gray-800">{project.title}</h3>
         <span className={`text-xs px-2.5 py-1 rounded-full font-medium ${statusColors[project.project_status] || 'bg-gray-100'}`}>
