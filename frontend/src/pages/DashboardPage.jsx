@@ -26,15 +26,15 @@ const DashboardPage = () => {
             <p className="text-sm text-gray-500">Browse projects or create your own</p>
           </Link>
 
-          <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 opacity-50">
-            <h2 className="font-semibold text-gray-800 mb-1">Applications & Invitations</h2>
-            <p className="text-sm text-gray-500">Coming in Module 8</p>
-          </div>
+          <Link to="/applications" className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition">
+            <h2 className="font-semibold text-gray-800 mb-1">My Applications</h2>
+            <p className="text-sm text-gray-500">Track projects you've applied to</p>
+          </Link>
 
-          <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 opacity-50">
-            <h2 className="font-semibold text-gray-800 mb-1">My Team</h2>
-            <p className="text-sm text-gray-500">Coming soon</p>
-          </div>
+          <Link to="/invitations" className="bg-white rounded-xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition">
+            <h2 className="font-semibold text-gray-800 mb-1">My Invitations</h2>
+            <p className="text-sm text-gray-500">Respond to team invitations</p>
+          </Link>
         </div>
       </div>
     </div>
